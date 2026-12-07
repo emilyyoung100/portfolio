@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emily Young · Creativity Portfolio · CBE 400</title>
+<meta name="description" content="A creativity portfolio by Emily Young for CBE 400 — five creative things from before the semester and five from this semester.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,500&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#fdf7f2; --paper:#ffffff; --ink:#3d2b35; --soft:#8a6b7c;
+    --pink:#e8618c; --pink-deep:#c13f6c; --peach:#fbe4ec; --mint:#e7f4ee;
+    --gold:#e0a458; --line:#f0dde6;
+    --serif:"Fraunces",Georgia,serif; --sans:"Nunito","Segoe UI",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:var(--sans);background:var(--cream);color:var(--ink);line-height:1.6}
+
+  .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+
+  /* ---------- header ---------- */
+  header{padding:72px 0 30px;text-align:center;position:relative}
+  .kicker{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-deep);background:var(--peach);border:1px solid #f3c6d6;padding:7px 18px;border-radius:999px}
+  h1{font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,5.4vw,3.6rem);line-height:1.08;margin:18px 0 10px}
+  h1 em{font-style:italic;color:var(--pink)}
+  .lede{max-width:640px;margin:0 auto;color:var(--soft);font-size:1.05rem}
+  .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+  .chip{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.85rem;font-weight:700;color:var(--soft)}
+  .chip b{color:var(--pink-deep)}
+  .squiggle{display:block;margin:34px auto 0;width:min(520px,80%)}
+
+  /* ---------- sections ---------- */
+  section{margin:46px 0}
+  .sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:8px}
+  .sec-num{font-family:var(--serif);font-style:italic;font-weight:500;font-size:1.05rem;color:var(--gold);letter-spacing:.06em}
+  h2{font-family:var(--serif);font-weight:900;font-size:clamp(1.6rem,3.4vw,2.3rem)}
+  .sec-sub{color:var(--soft);margin:4px 0 26px;font-size:.98rem}
+
+  /* ---------- cards ---------- */
+  .card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:26px 26px 22px;margin-bottom:30px;box-shadow:0 10px 30px rgba(199,104,143,.07)}
+  .card-top{display:flex;gap:16px;align-items:flex-start}
+  .badge{flex:0 0 auto;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.5rem;background:var(--peach);border:1px solid #f3c6d6}
+  .card:nth-child(even) .badge{background:var(--mint);border-color:#cfe8db}
+  .card h3{font-family:var(--serif);font-weight:600;font-size:1.35rem;line-height:1.25}
+  .card h3 .n{color:var(--pink);font-style:italic;font-weight:500;margin-right:6px}
+  .card p{margin-top:8px;color:#5c4453;font-size:.97rem}
+  .tagrow{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+  .tag{font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--pink-deep);background:var(--peach);border-radius:999px;padding:4px 11px}
+  .tag.mint{color:#2c7a5b;background:var(--mint)}
+
+  /* ---------- photo galleries ---------- */
+  .gal{display:grid;gap:14px;margin-top:18px}
+  .gal.two{grid-template-columns:1fr 1fr}
+  .gal.three{grid-template-columns:2fr 1fr;grid-template-rows:auto auto}
+  .gal.three figure:first-child{grid-row:1 / span 2}
+  .gal.one{grid-template-columns:minmax(0,520px)}
+  figure{position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#f4e3ea}
+  figure img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5;transition:transform .5s ease}
+  .gal.two figure img,.gal.three figure img{aspect-ratio:4/5}
+  .wide figure img{aspect-ratio:4/3;object-fit:cover}
+  figure:hover img{transform:scale(1.045)}
+  figcaption{position:absolute;inset:auto 0 0 0;padding:26px 12px 10px;font-size:.8rem;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(46,20,32,.78));pointer-events:none}
+
+  /* ---------- planner (pdf) card ---------- */
+  .doc{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,#fdf0f5,#fbe9f1);border:1px dashed #e39cb9;border-radius:16px;padding:18px 20px;margin-top:16px;flex-wrap:wrap}
+  .doc .pdf-ico{flex:0 0 auto;width:46px;height:56px;background:var(--paper);border:1px solid #e8b9cc;border-radius:8px;display:grid;place-items:center;font-size:.68rem;font-weight:800;color:var(--pink-deep);position:relative}
+  .doc .pdf-ico::before{content:"";position:absolute;top:0;right:0;border-width:0 12px 12px 0;border-style:solid;border-color:#f6d7e3 #f6d7e3}
+  .doc .pdf-ico::after{content:"";position:absolute;top:0;right:0;border-width:0 0 12px 12px;border-style:solid;border-color:transparent var(--cream) transparent transparent;transform:translateX(1px)}
+  .doc b{display:block;font-size:1.02rem}
+  .doc span{color:var(--soft);font-size:.88rem}
+  .dl{margin-left:auto;text-decoration:none;background:var(--pink);color:#fff;font-weight:800;font-size:.9rem;padding:11px 22px;border-radius:999px;box-shadow:0 6px 16px rgba(232,97,140,.35);transition:background .2s}
+  .dl:hover{background:var(--pink-deep)}
+
+  /* ---------- lightbox ---------- */
+  #lb{position:fixed;inset:0;background:rgba(38,16,26,.92);display:none;place-items:center;z-index:50;padding:24px;cursor:zoom-out}
+  #lb.open{display:grid}
+  #lb img{max-width:min(1100px,94vw);max-height:86vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+  #lb p{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#f4d7e2;font-size:.9rem;font-weight:700}
+  #lb .x{position:absolute;top:14px;right:22px;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
+
+  /* ---------- footer / requirements ---------- */
+  footer{margin:70px 0 40px;border-top:2px solid var(--line);padding-top:30px}
+  details{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+  summary{cursor:pointer;font-weight:800;color:var(--pink-deep)}
+  ul.check{margin:14px 0 4px 4px;list-style:none}
+  ul.check li{padding:4px 0;font-size:.92rem;color:#5c4453}
+  ul.check li::before{content:"✔ ";color:#2c9a6d;font-weight:800}
+  .sig{text-align:center;margin-top:34px;color:var(--soft);font-size:.85rem}
+  .sig b{color:var(--ink)}
+
+  @media (max-width:720px){
+    .gal.two,.gal.three{grid-template-columns:1fr}
+    .gal.three figure:first-child{grid-row:auto}
+    .dl{margin-left:0}
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <span class="kicker">CBE 400 · Creativity Portfolio</span>
+  <h1>Ten Creative Things <em>I&rsquo;ve Made,&nbsp;Baked,&nbsp;Built &amp; Bedazzled</em></h1>
+  <p class="lede">A portfolio by <b>Emily Young</b> — five creative projects from before this semester, and five from the semester itself. Everything here was made by hand, on a schedule, or in a kitchen (sometimes all three).</p>
+  <div class="chips">
+    <span class="chip"><b>5</b> before the semester</span>
+    <span class="chip"><b>5</b> during the semester</span>
+    <span class="chip"><b>16</b> real photos</span>
+    <span class="chip"><b>1</b> race-plan PDF</span>
+  </div>
+  <svg class="squiggle" viewBox="0 0 520 24" fill="none" aria-hidden="true">
+    <path d="M4 14 Q 36 2 68 14 T 132 14 T 196 14 T 260 14 T 324 14 T 388 14 T 452 14 T 516 14" stroke="#e8618c" stroke-width="4" stroke-linecap="round" fill="none" opacity=".6"/>
+  </svg>
+</header>
+
+<main class="wrap">
+
+  <!-- ============ BEFORE THE SEMESTER ============ -->
+  <section id="before">
+    <div class="sec-head"><span class="sec-num">Part one —</span><h2>Before the Semester</h2></div>
+    <p class="sec-sub">Summer and long-ago projects: color, cash, garland, cheese, and glitter glue.</p>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">💗</div>
+        <div>
+          <h3><span class="n">1.</span>Teaching my friend how to dye my sister&rsquo;s and my hair</h3>
+          <p>I already knew how to do box and salon-style color, so I taught a friend the whole process — sectioning, processing times, how not to get dye on everything — and put both my sister and me in the chair as her practice models. Three heads, three foils-and-towel stages, zero salon bills.</p>
+          <div class="tagrow"><span class="tag">Skill-sharing</span><span class="tag">Beauty</span><span class="tag mint">Hands-on teaching</span></div>
+        </div>
+      </div>
+      <div class="gal two">
+        <figure class="wide"><img src="assets/img/hair-dye-supplies.jpg" alt="Hair dye tubes, applicator bottle, and boxes laid out on a counter" loading="lazy"><figcaption>The color bar: developer, applicator bottle, Redken Color Fusion &amp; AGEbeautiful</figcaption></figure>
+        <figure><img src="assets/img/hair-dye-selfie.jpg" alt="Three friends mid-dye-job, one with bright orange hair" loading="lazy"><figcaption>Processing day — the orange one walked out finished first</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🩸</div>
+        <div>
+          <h3><span class="n">2.</span>Donating plasma to earn money over the summer</h3>
+          <p>Resourceful beats creative, sometimes: I turned two-hours-at-a-time plasma donation into summer income. A reclining chair, a good book, and a regular schedule — the closest thing to getting paid for reading thrillers that I ever found.</p>
+          <div class="tagrow"><span class="tag">Resourcefulness</span><span class="tag">Money</span><span class="tag mint">Summer hustle</span></div>
+        </div>
+      </div>
+      <div class="gal one">
+        <figure><img src="assets/img/plasma-donation.jpg" alt="Plasma donation chair with a thriller novel resting on the donor's lap" loading="lazy"><figcaption>Two hours in the chair, book break — <i>The Housemaid&rsquo;s Secret</i> got read fast</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🎄</div>
+        <div>
+          <h3><span class="n">3.</span>DIY wall Christmas tree</h3>
+          <p>No tree, no problem. I zig-zagged garland up the corner of a room in a tree silhouette, wrapped it with string lights, and hid an improvised star-and-skirt base behind it. All command hooks — zero damage, maximum cozy, and it took an evening instead of a tree budget.</p>
+          <div class="tagrow"><span class="tag">Built project</span><span class="tag">Decorating</span><span class="tag mint">Renter-friendly</span></div>
+        </div>
+      </div>
+      <div class="gal one">
+        <figure><img src="assets/img/diy-christmas-tree.jpg" alt="Garland arranged in a zig-zag tree shape on a wall corner, wrapped in warm string lights" loading="lazy"><figcaption>The corner tree: garland + lights + confidence</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🧺</div>
+        <div>
+          <h3><span class="n">4.</span>Charcuterie board picnic with my sisters</h3>
+          <p>A full styled picnic for my sisters and me: a boarded cheese-and-cured-meat layout, heart cookies, Ferrero Rocher, candy in glass bowls, and a flower bouquet on a pink blanket. Composition, color, and snack architecture all count as creativity.</p>
+          <div class="tagrow"><span class="tag">Food styling</span><span class="tag">Event planning</span><span class="tag mint">Family tradition</span></div>
+        </div>
+      </div>
+      <div class="gal one">
+        <figure><img src="assets/img/charcuterie-picnic.jpg" alt="Overhead picnic spread with charcuterie board, heart cookies, chocolates and flowers on a pink blanket" loading="lazy"><figcaption>Board layout, cookie glaze, and the whole pink-blanket flat-lay</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🎓</div>
+        <div>
+          <h3><span class="n">5.</span>&ldquo;Little Miss&rdquo; graduation posters with my best friend</h3>
+          <p>For our friend&rsquo;s high school graduation, my best friend and I hand-lettered giant pink poster-board signs in the <i>Little Miss</i> book style — bold marker lettering, a hand-drawn graduate, and glitter-glue hearts — plus a grad-cap teddy bear. We ran the whole celebration look ourselves.</p>
+          <div class="tagrow"><span class="tag">Sign-making</span><span class="tag">Hand-lettering</span><span class="tag mint">Craft night</span></div>
+        </div>
+      </div>
+      <div class="gal one">
+        <figure><img src="assets/img/little-miss-poster.jpg" alt="Two friends at a stadium holding a pink hand-lettered Little Miss graduation poster" loading="lazy"><figcaption>&ldquo;Little Miss&hellip;&rdquo; — hand-lettered, glitter hearts included</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <!-- ============ DURING THE SEMESTER ============ -->
+  <section id="during">
+    <div class="sec-head"><span class="sec-num">Part two —</span><h2>During This Semester</h2></div>
+    <p class="sec-sub">Same brain, new outputs: training plans, Tupperware, pie crusts, UV lamps, and rhinestones.</p>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🏃‍♀️</div>
+        <div>
+          <h3><span class="n">6.</span>Built my own half-marathon race plan</h3>
+          <p>Instead of grabbing a generic plan off the internet, I engineered my own: a training schedule with mileage built week over week, my weekly movement planned around classes and labs, and the race itself paced on paper before a single mile was run. The deliverable is a printable planner — the creative act was the thinking behind it.</p>
+          <div class="tagrow"><span class="tag">Critical thinking</span><span class="tag">Planning</span><span class="tag mint">Written plan</span></div>
+        </div>
+      </div>
+      <div class="doc">
+        <div class="pdf-ico">PDF</div>
+        <div>
+          <b>_Emily Young — Half Marathon and Weekly Movement Planner</b>
+          <span>The full race plan + weekly movement planner I built and followed. Opens or downloads in one click.</span>
+        </div>
+        <a class="dl" href="assets/img/emily-young-half-marathon-planner.pdf" download>Open the plan ↓</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🥗</div>
+        <div>
+          <h3><span class="n">7.</span>Actually meal prepped all semester</h3>
+          <p>The creative part of meal prep is the menu math: foods that reheat well, don&rsquo;t repeat three days running, and still get eaten. Chopped veg assembly lines, yogurt-and-raspberry grab-and-go bowls, steak-and-potato plates, sweet-potato power bowls — made in batches on purpose, not by accident, and eaten in the library between problem sets.</p>
+          <div class="tagrow"><span class="tag">Systems thinking</span><span class="tag">Cooking</span><span class="tag mint">Consistency</span></div>
+        </div>
+      </div>
+      <div class="gal three">
+        <figure class="wide"><img src="assets/img/meal-prep-chopping.jpg" alt="Kitchen table covered with chopped cucumbers, carrots, onions, avocado and bowls of prepared food" loading="lazy"><figcaption>The assembly line: everything chopped before anything packed</figcaption></figure>
+        <figure><img src="assets/img/meal-prep-parfait.jpg" alt="Container of yogurt with raspberries and granola held up in a library study carrel" loading="lazy"><figcaption>Fuel between problem sets (Jump-Squat Pushup deck on screen)</figcaption></figure>
+        <figure><img src="assets/img/meal-prep-steak-bowl.jpg" alt="Bowl with steak, onions, potatoes and guacamole" loading="lazy"><figcaption>Steak · onion · potato · guac — batch #n</figcaption></figure>
+      </div>
+      <div class="gal two" style="margin-top:14px">
+        <figure><img src="assets/img/meal-prep-sweet-potato-bowl.jpg" alt="Bowl of roasted sweet potato, avocado and meat" loading="lazy"><figcaption>Sweet potato + avocado — the reheat-proof combo</figcaption></figure>
+        <figure class="wide"><img src="assets/img/meal-prep-plate.jpg" alt="Plate of cooked food from meal prep" loading="lazy"><figcaption>Day&rsquo;s plate: proof the batches actually get eaten</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">🥧</div>
+        <div>
+          <h3><span class="n">8.</span>Made apple pie from scratch</h3>
+          <p>Homemade crust rolled by hand, two pies, two finishes: one with a sunburst steam-cut top and sugar crust, one a full lattice. Nobody in the room was a professional pastry chef — the group shot is the whole pie crew mid-crust.</p>
+          <div class="tagrow"><span class="tag">Baking</span><span class="tag">From scratch</span><span class="tag mint">Group project</span></div>
+        </div>
+      </div>
+      <div class="gal two">
+        <figure><img src="assets/img/apple-pies.jpg" alt="Two baked apple pies, one sunburst-topped and one lattice-topped, cooling on a stove" loading="lazy"><figcaption>Two finishes: sunburst cut + full lattice</figcaption></figure>
+        <figure class="wide"><img src="assets/img/pie-crew.jpg" alt="Friends smiling beside a table with rolled dough and pie shells" loading="lazy"><figcaption>The pie crew with the rolled crust and shells</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">💅</div>
+        <div>
+          <h3><span class="n">9.</span>Learned to do gel nails</h3>
+          <p>Self-taught gel manicures: prep, application, cuticle work, and curing under a UV/LED lamp — plus doing a friend&rsquo;s set at the same time. The result photo speaks for itself: finished nails deployed immediately, at the Monopoly table, for reasons of economic strategy.</p>
+          <div class="tagrow"><span class="tag">Beauty skill</span><span class="tag">Self-taught</span><span class="tag mint">Detail work</span></div>
+        </div>
+      </div>
+      <div class="gal two">
+        <figure><img src="assets/img/gel-nails-session.jpg" alt="Gel nail setup with a sparkling UV lamp curing a hand while a friend works on nails nearby" loading="lazy"><figcaption>The lamp mid-cure (the lamp is also bedazzled — dedication)</figcaption></figure>
+        <figure><img src="assets/img/gel-nails-result.jpg" alt="Freshly manicured gel nails on a Monopoly board" loading="lazy"><figcaption>Field test: freshly gelled, immediately gambling in Monopoly money</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <div class="badge">✨</div>
+        <div>
+          <h3><span class="n">10.</span>Bedazzled my graphing calculator</h3>
+          <p>B-7000 glue, a wax-tip applicator, tweezers, and a 24-color tray of rhinestones: I converted a TI graphing calculator into the single most identifiable object in any engineering exam. The photo is the craft night mid-operation — multiple projects, multiple hands, approximately nine tubes of glue.</p>
+          <div class="tagrow"><span class="tag">Craft</span><span class="tag">Patience</span><span class="tag mint">Exam-flex</span></div>
+        </div>
+      </div>
+      <div class="gal one">
+        <figure><img src="assets/img/bedazzle-party.jpg" alt="Craft table covered in rhinestone trays, glue tubes, tweezers, and hands bedazzling objects including a calculator" loading="lazy"><figcaption>The bedazzling table mid-operation — jeweled calculator bottom-left</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <footer class="wrap">
+    <details>
+      <summary>Assignment requirements check (click to expand)</summary>
+      <ul class="check">
+        <li>Presentation format: a website ✔</li>
+        <li>At least five creative things from <b>before</b> this class — five shown (items 1–5) ✔</li>
+        <li>At least five creative things from <b>during</b> this semester, outside other class assignments — five shown (items 6–10) ✔</li>
+        <li>Each item states what it is ✔</li>
+        <li>Each item has a picture or text, or a link — every item has photos; the race plan links to the actual PDF ✔</li>
+        <li>Item variety matches the prompt&rsquo;s examples: baking, art, built projects, decorating, computer-adjacent planning, critical thinking ✔</li>
+      </ul>
+    </details>
+    <p class="sig">Built and photographed by <b>Emily Young</b> · CBE 400 · Fall 2026 · <b>✨</b></p>
+  </footer>
+
+</main>
+
+<div id="lb" role="dialog" aria-label="Photo enlarged"><span class="x">&times;</span><img alt=""><p></p></div>
+
+<script>
+  const lb = document.getElementById('lb');
+  const lbImg = lb.querySelector('img');
+  const lbCap = lb.querySelector('p');
+  document.querySelectorAll('figure').forEach(f => {
+    f.addEventListener('click', () => {
+      lbImg.src = f.querySelector('img').src;
+      lbImg.alt = f.querySelector('img').alt;
+      const cap = f.querySelector('figcaption');
+      lbCap.textContent = cap ? cap.textContent : '';
+      lb.classList.add('open');
+    });
+  });
+  lb.addEventListener('click', () => lb.classList.remove('open'));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+</script>
+</body>
+</html>
